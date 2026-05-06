@@ -1,0 +1,7 @@
+{
+    "name": "ifixit/psalm-jit-bug-repro",
+    "description": "Minimal repro: Psalm 6.4.1 false-positive on PHP 8.4.20 with JIT 1205",
+    "require-dev": {
+        "vimeo/psalm": "6.4.1"
+    }
+}
